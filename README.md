@@ -1,10 +1,11 @@
 ### Hi there 👋
+
 <div>
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=syz913&show_icons=true" />
+<img align="left" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=syz913&theme=github" />
 </div>
 
 <div>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syz913" />
+<img align="left" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=syz913&theme=github" />
 </div>
 
 <!--
